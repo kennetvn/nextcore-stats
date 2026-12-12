@@ -1,0 +1,71 @@
+{
+  "doLuc": "2026-12-12T11:17:22.705Z",
+  "web": {
+    "tep": 8658,
+    "dong": 914907,
+    "tsjs": 565189,
+    "css": 158445,
+    "sql": 42964,
+    "test": 145386,
+    "khac": 2923,
+    "tepTest": 1653
+  },
+  "ext": {
+    "tep": 684,
+    "dong": 142444,
+    "tsjs": 113268,
+    "css": 7328,
+    "sql": 0,
+    "test": 18619,
+    "khac": 3229,
+    "tepTest": 172
+  },
+  "ncb": {
+    "tep": 5235,
+    "dong": 790949,
+    "tsjs": 483093,
+    "css": 83102,
+    "sql": 0,
+    "test": 223773,
+    "khac": 981,
+    "tepTest": 2331,
+    "toolMcp": 166,
+    "banPhatHanh": 186
+  },
+  "tong": {
+    "tep": 14577,
+    "dong": 1848300,
+    "tsjs": 1161550,
+    "css": 248875,
+    "sql": 42964,
+    "test": 387778,
+    "khac": 7133,
+    "tepTest": 4156
+  },
+  "soExt": 9,
+  "beMat": {
+    "trang": 267,
+    "routeApi": 1131,
+    "model": 332,
+    "migration": 672
+  },
+  "commit": 27023,
+  "cocomo": {
+    "loi": {
+      "nguoiThang": 4147,
+      "thang": 59,
+      "nguoi": 70,
+      "usdVn": 9331225,
+      "usdMy": 46685987,
+      "dong": 1211647
+    },
+    "tatCa": {
+      "nguoiThang": 6461,
+      "thang": 70,
+      "nguoi": 92,
+      "usdVn": 14538006,
+      "usdMy": 72736552,
+      "dong": 1848300
+    }
+  }
+}
